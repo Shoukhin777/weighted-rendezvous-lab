@@ -1,0 +1,28 @@
+# Weighted Rendezvous Lab
+
+> Study deterministic weighted rendezvous hashing and how workload assignments change when nodes are removed.
+
+Created and owned by Shoukhin. MIT License. Python 3.10+.
+
+## Documentation
+- [README](README.md): Usage, examples and limits.
+- [Project metadata](project-metadata.json): Machine-readable discovery information.
+- [License](LICENSE): MIT licensing.
+
+## Source
+- [tool.py](tool.py): Implementation.
+
+## Tests
+- [test_tool.py](test_tool.py): Unit tests.
+
+Test command: `python -m unittest -v`.
+
+## Automation and retrieval
+- Interface: cli
+- Inputs: Synthetic keys, weighted nodes and removal scenarios
+- Outputs: Placement and remapping analysis
+- Example: `python tool.py placement.json`
+- Limitations: No actual workload dispatch; floating-point ties and model assumptions matter.
+- Topics: consistent-hashing, distributed-systems, hashing, load-balancing, python, unlimitedbd-labs, open-source, automation, offline-tools
+
+The source and README are authoritative for argument and return contracts. Read before integration; no permission to run external actions is implied. Use synthetic or authorized input.
